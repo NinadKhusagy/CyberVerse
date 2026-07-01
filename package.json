@@ -1,0 +1,15 @@
+{
+  "name":"cyberverse",
+  "private":true,
+  "version":"0.1.0",
+  "type":"module",
+  "scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},
+  "dependencies":{
+    "@react-three/drei":"^9.122.0",
+    "@react-three/fiber":"^9.3.0",
+    "react":"^19.1.0",
+    "react-dom":"^19.1.0",
+    "three":"^0.179.0"
+  },
+  "devDependencies":{"vite":"^7.0.0","@vitejs/plugin-react":"^4.7.0"}
+}
